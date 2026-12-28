@@ -1,0 +1,622 @@
+[
+  {
+    "flight": "KE2004",
+    "airline": "Korean Air",
+    "from": {
+      "iata": "HKG",
+      "icao": "VHHH",
+      "name": "Hong Kong International Airport",
+      "city": "Hong Kong",
+      "country": "HK",
+      "pos": [
+        113.915,
+        22.312
+      ]
+    },
+    "to": {
+      "iata": "ICN",
+      "icao": "RKSI",
+      "name": "Incheon International Airport",
+      "city": "Seoul",
+      "country": "KR",
+      "pos": [
+        126.451,
+        37.469
+      ]
+    },
+    "scheduledDepartureUtc": "2026-12-25T05:45:00.000Z",
+    "distanceKm": 2069,
+    "estimatedMinutes": 175,
+    "routeSource": "adsb.lol",
+    "scheduleSource": "Hong Kong International Airport"
+  },
+  {
+    "flight": "CX838",
+    "airline": "Cathay Pacific",
+    "from": {
+      "iata": "HKG",
+      "icao": "VHHH",
+      "name": "Hong Kong International Airport",
+      "city": "Hong Kong",
+      "country": "HK",
+      "pos": [
+        113.915,
+        22.312
+      ]
+    },
+    "to": {
+      "iata": "YVR",
+      "icao": "CYVR",
+      "name": "Vancouver International Airport",
+      "city": "Vancouver",
+      "country": "CA",
+      "pos": [
+        -123.184,
+        49.194
+      ]
+    },
+    "scheduledDepartureUtc": "2026-12-25T07:30:00.000Z",
+    "distanceKm": 10269,
+    "estimatedMinutes": 750,
+    "routeSource": "adsb.lol",
+    "scheduleSource": "Hong Kong International Airport"
+  },
+  {
+    "flight": "SQ893",
+    "airline": "Singapore Airlines",
+    "from": {
+      "iata": "HKG",
+      "icao": "VHHH",
+      "name": "Hong Kong International Airport",
+      "city": "Hong Kong",
+      "country": "HK",
+      "pos": [
+        113.915,
+        22.312
+      ]
+    },
+    "to": {
+      "iata": "SIN",
+      "icao": "WSSS",
+      "name": "Singapore Changi Airport",
+      "city": "Singapore",
+      "country": "SG",
+      "pos": [
+        103.994,
+        1.35
+      ]
+    },
+    "scheduledDepartureUtc": "2026-12-25T07:45:00.000Z",
+    "distanceKm": 2566,
+    "estimatedMinutes": 210,
+    "routeSource": "adsb.lol",
+    "scheduleSource": "Hong Kong International Airport"
+  },
+  {
+    "flight": "QR180",
+    "airline": "Qatar Airways",
+    "from": {
+      "iata": "OSL",
+      "icao": "ENGM",
+      "name": "Oslo Airport",
+      "city": "Oslo (Gardermoen)",
+      "country": "NO",
+      "pos": [
+        11.1,
+        60.194
+      ]
+    },
+    "to": {
+      "iata": "DOH",
+      "icao": "OTHH",
+      "name": "Hamad International Airport",
+      "city": "Doha",
+      "country": "QA",
+      "pos": [
+        51.608,
+        25.273
+      ]
+    },
+    "scheduledDepartureUtc": "2026-12-25T08:00:00.000Z",
+    "distanceKm": 4958,
+    "estimatedMinutes": 375,
+    "routeSource": "adsb.lol",
+    "scheduleSource": "Avinor (Oslo airport)"
+  },
+  {
+    "flight": "FJ392",
+    "airline": "Fiji Airways",
+    "from": {
+      "iata": "HKG",
+      "icao": "VHHH",
+      "name": "Hong Kong International Airport",
+      "city": "Hong Kong",
+      "country": "HK",
+      "pos": [
+        113.915,
+        22.312
+      ]
+    },
+    "to": {
+      "iata": "NAN",
+      "icao": "NFFN",
+      "name": "Nadi International Airport",
+      "city": "Nadi",
+      "country": "FJ",
+      "pos": [
+        177.438,
+        -17.762
+      ]
+    },
+    "scheduledDepartureUtc": "2026-12-25T08:10:00.000Z",
+    "distanceKm": 8220,
+    "estimatedMinutes": 605,
+    "routeSource": "adsb.lol",
+    "scheduleSource": "Hong Kong International Airport"
+  },
+  {
+    "flight": "SK4697",
+    "airline": "SAS",
+    "from": {
+      "iata": "OSL",
+      "icao": "ENGM",
+      "name": "Oslo Airport",
+      "city": "Oslo (Gardermoen)",
+      "country": "NO",
+      "pos": [
+        11.1,
+        60.194
+      ]
+    },
+    "to": {
+      "iata": "LPA",
+      "icao": "GCLP",
+      "name": "Gran Canaria Airport",
+      "city": "Gran Canaria Island",
+      "country": "ES",
+      "pos": [
+        -15.387,
+        27.932
+      ]
+    },
+    "scheduledDepartureUtc": "2026-12-25T08:10:00.000Z",
+    "distanceKm": 4105,
+    "estimatedMinutes": 315,
+    "routeSource": "adsb.lol",
+    "scheduleSource": "Avinor (Oslo airport)"
+  },
+  {
+    "flight": "SK4785",
+    "airline": "SAS",
+    "from": {
+      "iata": "OSL",
+      "icao": "ENGM",
+      "name": "Oslo Airport",
+      "city": "Oslo (Gardermoen)",
+      "country": "NO",
+      "pos": [
+        11.1,
+        60.194
+      ]
+    },
+    "to": {
+      "iata": "KEF",
+      "icao": "BIKF",
+      "name": "Keflavik International Airport",
+      "city": "Reykjavík",
+      "country": "IS",
+      "pos": [
+        -22.606,
+        63.985
+      ]
+    },
+    "scheduledDepartureUtc": "2026-12-25T08:10:00.000Z",
+    "distanceKm": 1781,
+    "estimatedMinutes": 155,
+    "routeSource": "adsb.lol",
+    "scheduleSource": "Avinor (Oslo airport)"
+  },
+  {
+    "flight": "CX840",
+    "airline": "Cathay Pacific",
+    "from": {
+      "iata": "HKG",
+      "icao": "VHHH",
+      "name": "Hong Kong International Airport",
+      "city": "Hong Kong",
+      "country": "HK",
+      "pos": [
+        113.915,
+        22.312
+      ]
+    },
+    "to": {
+      "iata": "JFK",
+      "icao": "KJFK",
+      "name": "John F. Kennedy International Airport",
+      "city": "New York",
+      "country": "US",
+      "pos": [
+        -73.779,
+        40.639
+      ]
+    },
+    "scheduledDepartureUtc": "2026-12-25T08:35:00.000Z",
+    "distanceKm": 12970,
+    "estimatedMinutes": 945,
+    "routeSource": "adsb.lol",
+    "scheduleSource": "Hong Kong International Airport"
+  },
+  {
+    "flight": "SK907",
+    "airline": "SAS",
+    "from": {
+      "iata": "OSL",
+      "icao": "ENGM",
+      "name": "Oslo Airport",
+      "city": "Oslo (Gardermoen)",
+      "country": "NO",
+      "pos": [
+        11.1,
+        60.194
+      ]
+    },
+    "to": {
+      "iata": "EWR",
+      "icao": "KEWR",
+      "name": "Newark Liberty International Airport",
+      "city": "Newark",
+      "country": "US",
+      "pos": [
+        -74.171,
+        40.689
+      ]
+    },
+    "scheduledDepartureUtc": "2026-12-25T09:45:00.000Z",
+    "distanceKm": 5933,
+    "estimatedMinutes": 445,
+    "routeSource": "adsb.lol",
+    "scheduleSource": "Avinor (Oslo airport)"
+  },
+  {
+    "flight": "DY370",
+    "airline": "Norwegian Air Shuttle",
+    "from": {
+      "iata": "OSL",
+      "icao": "ENGM",
+      "name": "Oslo Airport",
+      "city": "Oslo (Gardermoen)",
+      "country": "NO",
+      "pos": [
+        11.1,
+        60.194
+      ]
+    },
+    "to": {
+      "iata": "TOS",
+      "icao": "ENTC",
+      "name": "Tromsø Airport",
+      "city": "Tromsø",
+      "country": "NO",
+      "pos": [
+        18.919,
+        69.683
+      ]
+    },
+    "scheduledDepartureUtc": "2026-12-25T09:45:00.000Z",
+    "distanceKm": 1115,
+    "estimatedMinutes": 105,
+    "routeSource": "adsb.lol",
+    "scheduleSource": "Avinor (Oslo airport)"
+  },
+  {
+    "flight": "NZ080",
+    "airline": "Air New Zealand",
+    "from": {
+      "iata": "HKG",
+      "icao": "VHHH",
+      "name": "Hong Kong International Airport",
+      "city": "Hong Kong",
+      "country": "HK",
+      "pos": [
+        113.915,
+        22.312
+      ]
+    },
+    "to": {
+      "iata": "AKL",
+      "icao": "NZAA",
+      "name": "Auckland International Airport",
+      "city": "Auckland",
+      "country": "NZ",
+      "pos": [
+        174.786,
+        -37.012
+      ]
+    },
+    "scheduledDepartureUtc": "2026-12-25T09:50:00.000Z",
+    "distanceKm": 9170,
+    "estimatedMinutes": 675,
+    "routeSource": "adsb.lol",
+    "scheduleSource": "Hong Kong International Airport"
+  },
+  {
+    "flight": "SK4023",
+    "airline": "SAS",
+    "from": {
+      "iata": "OSL",
+      "icao": "ENGM",
+      "name": "Oslo Airport",
+      "city": "Oslo (Gardermoen)",
+      "country": "NO",
+      "pos": [
+        11.1,
+        60.194
+      ]
+    },
+    "to": {
+      "iata": "SVG",
+      "icao": "ENZV",
+      "name": "Stavanger Airport, Sola",
+      "city": "Stavanger",
+      "country": "NO",
+      "pos": [
+        5.638,
+        58.877
+      ]
+    },
+    "scheduledDepartureUtc": "2026-12-25T10:25:00.000Z",
+    "distanceKm": 341,
+    "estimatedMinutes": 50,
+    "routeSource": "adsb.lol",
+    "scheduleSource": "Avinor (Oslo airport)"
+  },
+  {
+    "flight": "QF128",
+    "airline": "Qantas",
+    "from": {
+      "iata": "HKG",
+      "icao": "VHHH",
+      "name": "Hong Kong International Airport",
+      "city": "Hong Kong",
+      "country": "HK",
+      "pos": [
+        113.915,
+        22.312
+      ]
+    },
+    "to": {
+      "iata": "SYD",
+      "icao": "YSSY",
+      "name": "Sydney Kingsford Smith International Airport",
+      "city": "Sydney (Mascot)",
+      "country": "AU",
+      "pos": [
+        151.177,
+        -33.946
+      ]
+    },
+    "scheduledDepartureUtc": "2026-12-25T11:25:00.000Z",
+    "distanceKm": 7394,
+    "estimatedMinutes": 550,
+    "routeSource": "adsb.lol",
+    "scheduleSource": "Hong Kong International Airport"
+  },
+  {
+    "flight": "CX882",
+    "airline": "Cathay Pacific",
+    "from": {
+      "iata": "HKG",
+      "icao": "VHHH",
+      "name": "Hong Kong International Airport",
+      "city": "Hong Kong",
+      "country": "HK",
+      "pos": [
+        113.915,
+        22.312
+      ]
+    },
+    "to": {
+      "iata": "LAX",
+      "icao": "KLAX",
+      "name": "Los Angeles International Airport",
+      "city": "Los Angeles",
+      "country": "US",
+      "pos": [
+        -118.408,
+        33.943
+      ]
+    },
+    "scheduledDepartureUtc": "2026-12-25T11:50:00.000Z",
+    "distanceKm": 11664,
+    "estimatedMinutes": 850,
+    "routeSource": "adsb.lol",
+    "scheduleSource": "Hong Kong International Airport"
+  },
+  {
+    "flight": "TP763",
+    "airline": "TAP Portugal",
+    "from": {
+      "iata": "OSL",
+      "icao": "ENGM",
+      "name": "Oslo Airport",
+      "city": "Oslo (Gardermoen)",
+      "country": "NO",
+      "pos": [
+        11.1,
+        60.194
+      ]
+    },
+    "to": {
+      "iata": "LIS",
+      "icao": "LPPT",
+      "name": "Lisbon Humberto Delgado Airport",
+      "city": "Lisbon",
+      "country": "PT",
+      "pos": [
+        -9.136,
+        38.781
+      ]
+    },
+    "scheduledDepartureUtc": "2026-12-25T12:00:00.000Z",
+    "distanceKm": 2769,
+    "estimatedMinutes": 220,
+    "routeSource": "adsb.lol",
+    "scheduleSource": "Avinor (Oslo airport)"
+  },
+  {
+    "flight": "TG955",
+    "airline": "Thai Airways International",
+    "from": {
+      "iata": "OSL",
+      "icao": "ENGM",
+      "name": "Oslo Airport",
+      "city": "Oslo (Gardermoen)",
+      "country": "NO",
+      "pos": [
+        11.1,
+        60.194
+      ]
+    },
+    "to": {
+      "iata": "BKK",
+      "icao": "VTBS",
+      "name": "Suvarnabhumi Airport",
+      "city": "Bangkok",
+      "country": "TH",
+      "pos": [
+        100.747,
+        13.681
+      ]
+    },
+    "scheduledDepartureUtc": "2026-12-25T12:20:00.000Z",
+    "distanceKm": 8671,
+    "estimatedMinutes": 640,
+    "routeSource": "adsb.lol",
+    "scheduleSource": "Avinor (Oslo airport)"
+  },
+  {
+    "flight": "EK160",
+    "airline": "Emirates",
+    "from": {
+      "iata": "OSL",
+      "icao": "ENGM",
+      "name": "Oslo Airport",
+      "city": "Oslo (Gardermoen)",
+      "country": "NO",
+      "pos": [
+        11.1,
+        60.194
+      ]
+    },
+    "to": {
+      "iata": "DXB",
+      "icao": "OMDB",
+      "name": "Dubai International Airport",
+      "city": "Dubai",
+      "country": "AE",
+      "pos": [
+        55.371,
+        25.25
+      ]
+    },
+    "scheduledDepartureUtc": "2026-12-25T13:00:00.000Z",
+    "distanceKm": 5138,
+    "estimatedMinutes": 390,
+    "routeSource": "adsb.lol",
+    "scheduleSource": "Avinor (Oslo airport)"
+  },
+  {
+    "flight": "AY100",
+    "airline": "Finnair",
+    "from": {
+      "iata": "HKG",
+      "icao": "VHHH",
+      "name": "Hong Kong International Airport",
+      "city": "Hong Kong",
+      "country": "HK",
+      "pos": [
+        113.915,
+        22.312
+      ]
+    },
+    "to": {
+      "iata": "HEL",
+      "icao": "EFHK",
+      "name": "Helsinki Vantaa Airport",
+      "city": "Helsinki (Vantaa)",
+      "country": "FI",
+      "pos": [
+        24.963,
+        60.318
+      ]
+    },
+    "scheduledDepartureUtc": "2026-12-25T13:45:00.000Z",
+    "distanceKm": 7809,
+    "estimatedMinutes": 580,
+    "routeSource": "adsb.lol",
+    "scheduleSource": "Hong Kong International Airport"
+  },
+  {
+    "flight": "TK071",
+    "airline": "Turkish Airlines",
+    "from": {
+      "iata": "HKG",
+      "icao": "VHHH",
+      "name": "Hong Kong International Airport",
+      "city": "Hong Kong",
+      "country": "HK",
+      "pos": [
+        113.915,
+        22.312
+      ]
+    },
+    "to": {
+      "iata": "IST",
+      "icao": "LTFM",
+      "name": "İstanbul Airport",
+      "city": "Istanbul",
+      "country": "TR",
+      "pos": [
+        28.732,
+        41.275
+      ]
+    },
+    "scheduledDepartureUtc": "2026-12-25T15:15:00.000Z",
+    "distanceKm": 8007,
+    "estimatedMinutes": 590,
+    "routeSource": "adsb.lol",
+    "scheduleSource": "Hong Kong International Airport"
+  },
+  {
+    "flight": "ET645",
+    "airline": "Ethiopian Airlines",
+    "from": {
+      "iata": "HKG",
+      "icao": "VHHH",
+      "name": "Hong Kong International Airport",
+      "city": "Hong Kong",
+      "country": "HK",
+      "pos": [
+        113.915,
+        22.312
+      ]
+    },
+    "to": {
+      "iata": "ADD",
+      "icao": "HAAB",
+      "name": "Addis Ababa Bole International Airport",
+      "city": "Addis Ababa",
+      "country": "ET",
+      "pos": [
+        38.799,
+        8.978
+      ]
+    },
+    "scheduledDepartureUtc": "2026-12-25T15:55:00.000Z",
+    "distanceKm": 8107,
+    "estimatedMinutes": 600,
+    "routeSource": "adsbdb",
+    "scheduleSource": "Hong Kong International Airport"
+  }
+]

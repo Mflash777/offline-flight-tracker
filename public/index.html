@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Offline flight tracker</title>
+<meta name="theme-color" content="#070b18">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="My flight">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="icon" href="./icon-180.png">
+<link rel="apple-touch-icon" href="./icon-180.png">
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<canvas id="view" role="img" aria-label="View from behind the plane"></canvas>
+<canvas id="map" role="img" aria-label="Map of your flight" hidden></canvas>
+<div id="ahead" aria-hidden="true" hidden><i></i><span></span></div>
+
+<main id="find" class="sheet glass" hidden>
+  <h1>Follow your flight without wifi</h1>
+  <div id="saved"></div>
+  <button id="all" type="button" class="quiet" hidden></button>
+  <form id="form" autocomplete="off" novalidate>
+    <div class="pair">
+      <label>Flight number<input id="flight" placeholder="BA117" autocapitalize="characters" spellcheck="false" enterkeyhint="next"></label>
+      <label>Date<input id="date" type="date"></label>
+    </div>
+    <label class="airport">Going to, if you know it<input id="to" placeholder="City or airport code" spellcheck="false" role="combobox" aria-expanded="false" aria-controls="to-list"><ul id="to-list" role="listbox" hidden></ul></label>
+    <div id="manual" hidden>
+      <label class="airport">Leaving from<input id="from" placeholder="City or airport code" spellcheck="false" role="combobox" aria-expanded="false" aria-controls="from-list"><ul id="from-list" role="listbox" hidden></ul></label>
+    </div>
+    <p id="problem" role="alert" hidden></p>
+    <button id="search" class="main">Find flight</button>
+    <button id="by-hand" type="button" class="quiet">Enter the airports myself</button>
+    <button id="see-mil" type="button" class="quiet">Military aircraft in the air now</button>
+  </form>
+  <p id="install" class="note" hidden></p>
+</main>
+
+<section id="mil" class="sheet glass" hidden>
+  <h1>Military aircraft</h1>
+  <p id="mil-note" class="note" role="status"></p>
+  <div id="mil-list"></div>
+  <button id="mil-back" class="quiet">Back</button>
+</section>
+
+<section id="check" class="sheet glass" hidden>
+  <h1 id="check-title"></h1>
+  <p id="check-info"></p>
+  <fieldset>
+    <legend>Time in the air</legend>
+    <label><input id="hours" type="number" inputmode="numeric" min="0" max="20"> hours</label>
+    <label><input id="mins" type="number" inputmode="numeric" min="0" max="59"> minutes</label>
+  </fieldset>
+  <p id="check-time" class="note"></p>
+  <p id="check-problem" role="alert" hidden></p>
+  <button id="watch-live" class="main" hidden>Watch it live now</button>
+  <button id="download" class="main">Download for offline</button>
+  <button id="check-back" class="quiet">Back</button>
+</section>
+
+<section id="fly" hidden>
+  <header>
+    <button id="fly-back" class="round glass" aria-label="All flights"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
+    <button id="status" class="pill glass" aria-expanded="false" aria-controls="gps-note"><i></i><span id="source"></span></button>
+    <button id="mode" class="round glass" aria-label="Show the map"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c5 5 5 12 0 17M12 3.5c-5 5-5 12 0 17"/></svg></button>
+  </header>
+  <div id="headline"><p id="lead"></p><p id="left"></p><p id="over"></p></div>
+  <div id="mapbtns" hidden><button id="whole" class="glass">Whole route</button><button id="follow" class="glass">Follow plane</button></div>
+  <div id="deck">
+    <p id="gps-note" class="glass" hidden></p>
+    <article class="glass card">
+      <div class="ends codes"><strong id="end-from"></strong><strong id="end-to"></strong></div>
+      <div id="track" aria-hidden="true"><i></i><svg viewBox="0 0 24 24"><path d="M23 12c0-1-1.5-1.8-3.500-1.800H15L9 2H6.800l3 8.200H5.200L3 7.500H1.200L2.500 12l-1.300 4.500H3l2.200-2.700h4.600L6.800 22H9l6-8.200h4.500c2 0 3.500-.8 3.500-1.800z"/></svg></div>
+      <div class="ends"><span id="time-from"></span><span id="time-to"></span></div>
+      <dl id="stats">
+        <div><dt>Speed</dt><dd id="speed"></dd></div>
+        <div><dt>Altitude</dt><dd id="alt"></dd></div>
+        <div><dt>Outside</dt><dd id="outside"></dd></div>
+      </dl>
+    </article>
+    <button id="takeoff" class="main">We took off</button>
+    <div id="tiles">
+      <button id="seat-tile" class="glass tile"><span><small>Seat</small><b id="seat"></b></span></button>
+      <button id="plane-tile" class="glass tile"><span><small>Plane</small><b id="plane-name"></b></span></button>
+      <button id="took-tile" class="glass tile"><span><small id="took-label">In the air</small><b id="took-at"></b></span></button>
+    </div>
+  </div>
+</section>
+
+<dialog id="fix" class="glass"><form method="dialog">
+  <h2>Takeoff time</h2>
+  <label>Took off at, by your phone's clock<input id="took" type="time"></label>
+  <button class="main">Done</button>
+  <button id="reset" class="quiet" type="button">We haven't taken off yet</button>
+</form></dialog>
+<dialog id="info" class="glass"><form method="dialog">
+  <h2 id="info-title"></h2>
+  <dl id="info-rows"></dl>
+  <label id="pick-row">Wrong plane? Choose the right one<select id="pick"></select></label>
+  <p class="note">Live positions: adsb.lol and adsb.fi volunteers.</p>
+  <a id="google" target="_blank" rel="noopener noreferrer">See gates and delays on Google</a>
+  <button class="main">Done</button>
+</form></dialog>
+<dialog id="seat-box" class="glass"><form method="dialog">
+  <h2>Your seat</h2>
+  <label>Seat number<input id="seat-in" maxlength="4" placeholder="24A" autocapitalize="characters" autocomplete="off"></label>
+  <button class="main">Save</button>
+</form></dialog>
+
+<script src="./vendor/d3-array.min.js"></script>
+<script src="./vendor/d3-geo.min.js"></script>
+<script src="./config.js"></script>
+<script src="./assets.js"></script>
+<script type="module" src="./app.js"></script>
+</body>
+</html>

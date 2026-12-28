@@ -1,0 +1,13 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { TYPES, MODELS, planeFor } from '../public/planes.js';
+import { isThisFlight, newTrip, takeOff } from '../public/estimate.js';
+import { buildPath, pointAt, ahead, distance } from '../public/geo.js';
+test('every plane type has a shape', () => { for (const t of Object.values(TYPES)) assert.ok(MODELS[t.model], t.code); });
+test('different types get different shapes', () => { assert.equal(planeFor('A388').spec.eng.length, 2); assert.equal(planeFor('B738').spec.eng.length, 1); assert.ok(planeFor('A21N').spec.L > planeFor('A20N').spec.L); assert.equal(planeFor('H60').spec.kind, 'heli'); });
+test('an unknown type still gets a plane, marked as not exact', () => { const p = planeFor('ZZZZ'); assert.equal(p.exact, false); assert.ok(p.spec.L); assert.equal(planeFor(null).name, 'Type not known'); });
+test('ahead moves the right distance', () => assert.ok(Math.abs(distance([10, 50], ahead([10, 50], 70, 100)) - 100) < 1));
+const plan = { date: '2026-12-27', minutes: 420 }, path = buildPath([[-0.46, 51.47], [-73.78, 40.64]]), day = ms => new Date(ms).toISOString().slice(0, 10), at = Date.parse('2026-12-27T12:00:00Z');
+const seen = share => ({ pos: pointAt(path, path.km * share), kmh: 850, at });
+test('a live plane counts only if it left on the flight date', () => { assert.ok(isThisFlight(plan, path, newTrip(), seen(.5), day)); assert.ok(!isThisFlight({ ...plan, date: '2026-12-28' }, path, newTrip(), seen(.5), day)); });
+test('a live plane that does not match your takeoff is ignored', () => { assert.ok(isThisFlight(plan, path, takeOff(newTrip(), at - 200 * 60000), seen(.5), day)); assert.ok(!isThisFlight(plan, path, takeOff(newTrip(), at - 20 * 3600000), seen(.5), day)); assert.ok(!isThisFlight(plan, path, newTrip(), { ...seen(.5), pos: [100, -30] }, day)); });

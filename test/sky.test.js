@@ -1,0 +1,10 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { sunHeight, outsideC, axes, dot } from '../public/sky.js';
+const near = (a, b, by) => assert.ok(Math.abs(a - b) < by, `${a} is not near ${b}`);
+test('sun is overhead on the equator at the March equinox', () => near(sunHeight([0, 0], Date.parse('2026-03-20T12:07:00Z')), 90, 1));
+test('London midsummer noon and midwinter noon', () => { near(sunHeight([0, 51.5], Date.parse('2026-06-21T12:02:00Z')), 61.9, 0.5); near(sunHeight([0, 51.5], Date.parse('2026-12-21T11:58:00Z')), 15.1, 0.5); });
+test('New York sunset on 27 December is about 4:35 PM', () => near(sunHeight([-74, 40.7], Date.parse('2026-12-27T21:35:00Z')), -0.8, 0.7));
+test('it is night in Hong Kong when it is noon in New York', () => assert.ok(sunHeight([114, 22.3], Date.parse('2026-12-27T17:00:00Z')) < -40));
+test('outside temperature', () => { assert.equal(outsideC(0), 15); assert.equal(outsideC(11890), -56.5); });
+test('axes are at right angles', () => { const a = axes([33, -47]); near(dot(a.up, a.east), 0, 1e-9); near(dot(a.up, a.north), 0, 1e-9); near(dot(a.east, a.north), 0, 1e-9); });
