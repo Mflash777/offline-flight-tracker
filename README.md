@@ -7,14 +7,18 @@ Look up your flight at home, download it, and watch it on your phone with no wif
 
 ## Put it on your phone
 Phones only allow offline apps and GPS on a secure (https) address, so the app needs a small web host.
-Render hosts everything, including live positions, from a **private** GitHub repository. `render.yaml` has the settings.
+GitHub Pages hosts the app. Every push to `main` runs the tests and publishes it (`.github/workflows/pages.yml`).
 
-1. Sign in at https://render.com with GitHub and give it access to this repository only.
-2. Choose New, then Blueprint, pick the repository and approve it.
-3. When it says Live, copy the address ending in `.onrender.com`. Each push to `main` updates it.
+1. In the repository on GitHub: Settings, Pages, and set Source to **GitHub Actions**. Free accounts need the repository to be public for this.
+2. The address is https://mflash777.github.io/offline-flight-tracker/
 
-The free plan sleeps after 15 minutes without visitors, so the first search can take about a minute. Downloaded flights do not need the server.
-GitHub Pages is also possible with a public repository or GitHub Pro: run the workflow in `.github/workflows/pages.yml` by hand and set the `FLIGHT_SERVER` variable to the Render address.
+There it can look up routes, download flights and work offline. Live positions and military aircraft need the small server in `server.js`, because the live services do not let web pages read them directly:
+
+1. Sign in at https://render.com with GitHub, choose New, then Blueprint, and pick this repository. `render.yaml` has the settings.
+2. Copy the address ending in `.onrender.com`.
+3. In the repository on GitHub: Settings, Secrets and variables, Actions, Variables. Add `FLIGHT_SERVER` with that address, then run the publish workflow again from the Actions tab.
+
+Render's free plan sleeps after 15 minutes without visitors, so live positions can take about a minute to start.
 
 Then, on your phone:
 
