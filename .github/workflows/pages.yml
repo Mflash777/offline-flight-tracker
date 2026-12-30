@@ -1,7 +1,6 @@
 name: Publish to GitHub Pages
+# Runs only when started by hand: Pages needs a public repository or GitHub Pro, and this code is private.
 on:
-  push:
-    branches: [main]
   workflow_dispatch:
 permissions:
   contents: read
